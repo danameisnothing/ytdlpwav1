@@ -17,11 +17,11 @@ final class Preferences {
   // https://www.reddit.com/r/youtubedl/comments/t7b3mn/ytdlp_special_characters_in_output_o/ (I am a dumbass)
   /// The template for the command used to fetch information about videos in a playlist
   final fetchVideoInfosCmd =
-      'yt-dlp --verbose --simulate --no-flat-playlist --no-mark-watched --print "%(.{title,id,description,uploader,upload_date})j" --restrict-filenames --windows-filenames --retries 2147483647 --fragment-retries 2147483647 --extractor-retries 0 "<cookie_arg>" "https://www.youtube.com/playlist?list=<playlist_id>"';
+      'yt-dlp --verbose --simulate --no-flat-playlist --no-mark-watched --print "%(.{title,id,description,uploader,upload_date})j" --restrict-filenames --windows-filenames --retries 2147483647 --fragment-retries 2147483647 --extractor-retries 0 <cookie_arg> "https://www.youtube.com/playlist?list=<playlist_id>"';
   // https://github.com/yt-dlp/yt-dlp/issues/8562
   /// The template for the command used to fetch how many videos in a playlist
   final fetchPlaylistItemCountCmd =
-      'yt-dlp --verbose --playlist-items 0-1 --simulate --no-flat-playlist --no-mark-watched --print "%(.{playlist_count})j" --retries 2147483647 --fragment-retries 2147483647 --extractor-retries 0 "<cookie_arg>" "https://www.youtube.com/playlist?list=<playlist_id>"';
+      'yt-dlp --verbose --playlist-items 0-1 --simulate --no-flat-playlist --no-mark-watched --print "%(.{playlist_count})j" --retries 2147483647 --fragment-retries 2147483647 --extractor-retries 0 <cookie_arg> "https://www.youtube.com/playlist?list=<playlist_id>"';
   // https://www.reddit.com/r/youtubedl/comments/19ary5t/is_png_thumbnail_on_mkv_broken_on_ytdlp/
   /// The template for the command used to download a video (tries it with the preferred settings right out of the bat)
   final videoPreferredCmd =
